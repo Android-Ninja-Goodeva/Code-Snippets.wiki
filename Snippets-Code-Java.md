@@ -123,3 +123,30 @@ Pilih tipe file `Class`, jika sudah tekan `Enter` pada keyboard, dan berikut ada
 ![](https://github.com/Android-Ninja-Goodeva/Code-Snippets/blob/master/captures/result-membuat-class-unitest.PNG)
 
 Done disini kita sudah dapat bekerja dan melakukan Unit Testing kodingan disini, tanpa harus debug aplikasi yang lumayan lama, disini kita dapat mempersingkat waktu dengan fokus 1 tujuan
+
+#### **e. Mengeksekusi Function dalam Class Unit Test**
+
+Diatas kita sudah membuat Class untuk melakukan Unit Testing Kodingan, selanjutnya kita akan menambahkan sebuah function test dengan annotation `@Test` pada module tersebut agar dapat dieksekusi untuk melakukan testing,
+
+Pastikan menambahkan Annotation @Test seperti dibawah ini
+
+![](https://github.com/Android-Ninja-Goodeva/Code-Snippets/blob/master/captures/annotation-test.PNG)
+
+Berikut snippet dari kodingan 
+
+```.java
+    @Test
+    public void printOutHallo() {
+        System.out.println("Hallo, ini function pertama saya dalam Unit Test!");
+    }
+```
+
+Untuk menjalankannya / mengeksekusinya cukup simple, yaitu dengan menekan tombol / icon `Run` pada `sisi kiri kodingan` / module function tersebut
+
+![](https://github.com/Android-Ninja-Goodeva/Code-Snippets/blob/master/captures/run-test.PNG)
+
+dan berikut hasil output dari eksekusinya
+
+![](https://github.com/Android-Ninja-Goodeva/Code-Snippets/blob/master/captures/hasil-eksekusi-unit-test.PNG)
+
+Kesimpulannya, untuk membuat sebuah function untuk menguji sebuah kodingan, harus ditambahkan `Annotation @Test` pada bagian atas module tersebut dibuat
