@@ -44,3 +44,24 @@ Klik pada bagian `Run`, kemudian tekan `CTRL + F` untuk melakukan mencarian, pas
 ```.java
 Log.i("Keyword", "Message");
 ```
+
+# B. Java Functions
+Berikut merupakan implementasi f`unction-function` yang sudah kami pelajari untuk penggunaan beberapa aplikasi, dimana function-function ini sangat membantu `pengembangan aplikasi` yang pernah kami kerjakan, sebagai berikut
+
+### 1. Membuat Unit Testing
+Dari situs resmi Google Android Developoer, Unit Testing merupakan, 
+
+![](https://github.com/Android-Ninja-Goodeva/Code-Snippets/blob/master/captures/informasi-unit-testing.PNG)
+
+Apa yang harus di perhatikan? Di file `build.gradle` tingkat teratas aplikasi, tentukan library berikut sebagai dependensi:
+
+```.build.gradle
+    dependencies {
+        // Required -- JUnit 4 framework
+        testImplementation 'junit:junit:4.12'
+        // Optional -- Robolectric environment
+        testImplementation 'androidx.test:core:1.0.0'
+        // Optional -- Mockito framework
+        testImplementation 'org.mockito:mockito-core:1.10.19'
+    }
+```
