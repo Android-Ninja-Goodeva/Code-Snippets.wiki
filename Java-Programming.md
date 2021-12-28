@@ -1,4 +1,4 @@
-Welcome to the Code-Snippets wiki!
+Welcome in my Snippets Wiki!
 
 # A. Java Logging Expectation
 Berikut merupakan beberapa potongan kodingan untuk menampilkan output ke dalam log ada beberapa cara dan metode
