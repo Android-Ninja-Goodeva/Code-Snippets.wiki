@@ -1,2 +1,2 @@
-Welcome in my Snippets Wiki!
+Welcome in my Snippets Android Java Wiki!
 
