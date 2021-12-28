@@ -1,6 +1,6 @@
 Welcome to the Code-Snippets wiki!
 
-# Java Logging Expectation
+# A. Java Logging Expectation
 Berikut merupakan beberapa potongan kodingan untuk menampilkan output ke dalam log ada beberapa cara dan metode
 
 ### 1. Membuat Logger dan Mengidentifikasi Class kedalam Output
