@@ -9,6 +9,7 @@ Berikut merupakan beberapa potongan kodingan untuk menampilkan output ke dalam l
 // Define diluar method (ex: onCreate), context masih dalam 1 class
 private static final Logger LOG = LoggerFactory.getLogger(AbstractChartFragment.class);
 
+// Tambahkan blok kode ini jika di dalam Abstract class, jika hanya activity atau fragment tidak perlu di define
 @Override
 public abstract String getTitle();
 
