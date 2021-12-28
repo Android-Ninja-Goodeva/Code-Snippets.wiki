@@ -17,6 +17,8 @@ Ada beberapa alasan kenapa kita mengubah dari `CMD` ke `Git Bash`, karena `tidak
 
 ![](https://github.com/Android-Ninja-Goodeva/Code-Snippets/blob/master/captures/cmd-as.PNG)
 
+#### **a. Mengubah Jalur Path access ke `Bash.exe` dari `Git`**
+
 Pada bagian ini, klik icon Folder pada field `Shell Path`, kemudian akan muncul kotak dialog
 
 ![](https://github.com/Android-Ninja-Goodeva/Code-Snippets/blob/master/captures/setup-to-git-bash.PNG)
@@ -24,6 +26,8 @@ Pada bagian ini, klik icon Folder pada field `Shell Path`, kemudian akan muncul 
 Kemudian arahkan ke file `bash.exe`, yang berada di path `C:\Program Files\Git\bin`, Pilih lalu kemudian tekan `OK`, Pastikan tampak seperti gambar dibawah ini
 
 ![](https://github.com/Android-Ninja-Goodeva/Code-Snippets/blob/master/captures/accept-setup-git-bash.PNG)
+
+#### **b. Menjalankan Git bash pada Android Studio IDE**
 
 `Apply` kemudian `tekan OK` untuk menyetujui perubahan, Kemudian ketika kita memanggil Terminal di Android Studio IDE kita akan tampak seperti dibawah ini
 
