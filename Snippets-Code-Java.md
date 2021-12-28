@@ -53,6 +53,8 @@ Dari situs resmi Google Android Developoer, Unit Testing merupakan,
 
 ![](https://github.com/Android-Ninja-Goodeva/Code-Snippets/blob/master/captures/informasi-unit-testing.PNG)
 
+#### **a. Sesuaikan Library pada `build.gradle` dalam project Android Studio**
+
 Apa yang harus di perhatikan? Di file `build.gradle` tingkat teratas aplikasi, tentukan library berikut sebagai dependensi:
 
 ```.build.gradle
