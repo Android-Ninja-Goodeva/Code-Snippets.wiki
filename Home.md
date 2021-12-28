@@ -1,6 +1,9 @@
 Welcome to the Code-Snippets wiki!
 
-### Java Logging Expectation
+# Java Logging Expectation
+Berikut merupakan beberapa potongan kodingan untuk menampilkan output ke dalam log ada beberapa cara dan metode
+
+### 1. Membuat Logger dan Mengidentifikasi Class kedalam Output
 
 ```.java
 // Define diluar method (ex: onCreate), context masih dalam 1 class
@@ -9,7 +12,7 @@ private static final Logger LOG = LoggerFactory.getLogger(AbstractChartFragment.
 @Override
 public abstract String getTitle();
 
-// Lakukan Mengambilan Log dengan contoh seperti ini
+// Lakukan Mengambilan Log dengan contoh seperti ini di mana kita ingin trace data tertentu
 LOG.info("" + getTitle() + ": number of samples:" + samples.size());
 ```
 berikut outputnya
